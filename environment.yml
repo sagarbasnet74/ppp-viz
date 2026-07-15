@@ -1,0 +1,32 @@
+name: ppp-viz
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - matplotlib
+  - seaborn
+  - plotly
+  - dash
+  - dash-bio
+  - dash-ag-grid
+  - cyvcf2
+  - pysam
+  - biopython
+  - pytest
+  - pytest-cov
+  - black
+  - flake8
+  - jupyter
+  - pip:
+    - diskcache
+    - dash-extensions
+    - dash-bootstrap-components
+    - mygene

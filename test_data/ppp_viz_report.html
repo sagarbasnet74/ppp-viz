@@ -1,0 +1,28 @@
+<style>
+body { font-family: Arial; margin: 40px; background: #1a1a2e; color: #eee; }
+h1 { color: #4ecdc4; }
+h2 { color: #ff6b6b; border-bottom: 2px solid #ff6b6b; padding-bottom: 10px; }
+.card { background: #16213e; padding: 20px; margin: 20px 0; border-radius: 10px; }
+.metric { display: inline-block; margin: 10px 20px; }
+.metric-value { font-size: 2em; color: #4ecdc4; }
+.metric-label { font-size: 0.9em; color: #aaa; }
+</style>
+</head>
+<body>
+<h1>PPP-Viz Analysis Report</h1>
+<div class='card'><h2>Dataset Overview</h2>
+<div class='metric'><div class='metric-value'>3</div><div class='metric-label'>Individuals</div></div>
+<div class='metric'><div class='metric-value'>4</div><div class='metric-label'>HWE Loci</div></div>
+<div class='metric'><div class='metric-value'>4</div><div class='metric-label'>Tajima D Windows</div></div>
+<div class='metric'><div class='metric-value'>4</div><div class='metric-label'>Fst SNPs</div></div>
+</div>
+<div class='card'><h2>Available Files</h2><ul><li>test.Tajima.D</li>
+<li>test.het</li>
+<li>test.hwe</li>
+<li>test.weir.fst</li>
+<li>test.windowed.pi</li></ul></div>
+<div class='card'><h2>Heterozygosity</h2><p>Mean: 0.7933</p><p>Most Inbred: sample2</p></div>
+<div class='card'><h2>Tajima D</h2><p>Mean: 0.4500</p><p>Positive: N/A</p></div>
+<div class='card'><h2>Fst</h2><p>Mean: 0.4225</p><p>High (&gt;0.5): N/A</p></div>
+<footer style='text-align:center;color:#666;'><p>PPP-Viz v0.1.0</p></footer>
+</body></html>
